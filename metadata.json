@@ -1,0 +1,6 @@
+{
+  "name": "Journal Formatter",
+  "description": "An AI-powered document formatting tool that automatically converts unformatted research papers into specific journal template formats like IEEE and Elsevier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
